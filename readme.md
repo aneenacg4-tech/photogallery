@@ -20,6 +20,7 @@ You can view a live demo by opening the `index.html` file in your browser.
 - Lightweight and dependency-free apart from Tailwind CSS CDN.
 
 [live@](https://aneenacg4-tech.github.io/photogallery/)
+![ss3](./chrome-capture-2026-04-20.png)
 
 ## Technologies Used
 
